@@ -29,7 +29,7 @@ export default function Card({ title, imgSrc, description }: Props) {
             <img src={imgSrc} />
             <p>{description}</p>
             <p>{randomText}</p>
-            <p>Doggo Counter: {counter}</p>
+            <p>Doggos remaining: {counter}</p>
         </div>
     )
 }
