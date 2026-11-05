@@ -12,19 +12,24 @@ const words = [
     'breeze', 'copper', 'meadow', 'island', 'canvas', 'rainfall'
 ];
 
-
-
 export default function Card({ title, imgSrc, description }: Props) {
     const randomText = Array.from({ length: 3 }, () => {
         const randomIndex = Math.floor(Math.random() * words.length);
         return words[randomIndex];
     }).join(' ');
+    const [counter, setCounter] = React.useState(5);
     return (
-        <div className={style.card}>
+        <div className={style.card} onClick={() => {
+            if (counter === 1) {
+                alert(`No more ${title} :(`);
+            }
+            setCounter(counter - 1);
+        }}>
             <h2>{title}</h2>
             <img src={imgSrc} />
             <p>{description}</p>
             <p>{randomText}</p>
+            <p>Doggo Counter: {counter}</p>
         </div>
     )
 }
