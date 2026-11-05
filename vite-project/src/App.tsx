@@ -1,15 +1,13 @@
 import { useState } from 'react'
 import './App.css'
-import Card from './components/Card'
-import Gif from './components/Gif'
+import CardContainer from './components/CardContainer'
 import Header from './components/Header'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
       <Header />
+      <CardContainer />
     </>
   )
 }
