@@ -2,12 +2,12 @@ import { useState } from 'react'
 import './App.css'
 import CardContainer from './components/CardContainer'
 import Header from './components/Header'
+import TaskItem from './components/TaskItem'
 
 function App() {
   return (
     <>
-      <Header />
-      <CardContainer />
+      <TaskItem title="*Star*" />
     </>
   )
 }

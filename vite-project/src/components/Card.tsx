@@ -23,7 +23,9 @@ export default function Card({ title, imgSrc, description }: Props) {
             if (counter === 1) {
                 alert(`No more ${title} :(`);
             }
-            setCounter(counter - 1);
+            if (counter > 0) {
+                setCounter(counter - 1);
+            }
         }}>
             <h2>{title}</h2>
             <img src={imgSrc} />
